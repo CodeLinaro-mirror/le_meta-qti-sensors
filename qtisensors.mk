@@ -2,6 +2,6 @@ include $(INCLUDE_DIR)/target.mk
 QTISENSORS:=
 
 ## Add target specific packages.
-ifeq ($(BOARD),sdxecho)
+ifeq ($(BOARD),echo)
 	QTISENSORS+= sensing-hub
 endif
